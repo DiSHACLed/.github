@@ -9,7 +9,7 @@ Below a logical overview of the repositories, interlinked through the brief desc
 
 ### Specifications
 
-- [dcat-shape-annotation-specification](https://github.com/DiSHACLed/dcat-shape-annotation)
+- [dcat-shape-annotation-specification](https://github.com/DiSHACLed/dcat-shape-annotation-specification)
     A vocabulary/ontology to
     - annotate DCAT *data sources* with corresponding SHACL shapes
     - represent *data-manipulating components* as DCAT entities with annotated SHACL shapes encoding (roughly);
