@@ -15,13 +15,11 @@ Below a logical overview of the repositories, interlinked through the brief desc
     - represent *data-manipulating components* as DCAT entities with annotated SHACL shapes encoding (roughly);
         + what kind of data the component expects when *consuming* (its "input" shapes)
         + what kind of data the component *produces* (its "output" shapes)
-
-- [discovery-specification](https://github.com/DiSHACLed/discovery-specification)
-    Specification to search among DCAT entities by using their corresponding SHACL annotations as indices. Given a "search" query/shape, the specification identifies all (partially) relevant DCAT entities.
-    An entity is (partially) relevant if the search query/shape (partially) [subsumes](https://github.com/DiSHACLed/subsumption-specification) the corresponding shapes with which it's annotated (see next bullet).
+    - Specification to search among DCAT entities by using their corresponding SHACL annotations as indices. Given a "search" query/shape, the specification identifies all (partially) relevant DCAT entities.
+        + An entity is (partially) relevant if the search query/shape (partially) [subsumes](https://github.com/DiSHACLed/subsumption-specification) the corresponding shapes with which it's annotated (see next bullet).    
 
 - [subsumption-specification](https://github.com/DiSHACLed/subsumption-specification)
-    Specifies the notion of subsumption between a query/shape (LHS) and a shape (RHS), used to decide whether a search query/shacl is relevant for a annotated shape in the [discovery-specification](https://github.com/DiSHACLed/discovery-specification).
+    Specifies the notion of subsumption between a query/shape (LHS) and a shape (RHS), used to decide whether a search query/shacl is relevant for a annotated shape in the [dcat-shape-annotation-specification](https://github.com/DiSHACLed/dcat-shape-annotation-specification).
 
 - [semantic-pipeline-specification](https://github.com/DiSHACLed/semantic-pipeline-specification)
     In this repo, we specify
